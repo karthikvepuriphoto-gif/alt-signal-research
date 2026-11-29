@@ -11,3 +11,4 @@ data/condensed_*.json
 data/trump_*.zip
 *.log
 __pycache__/
+claude_review/data/*.pkl
