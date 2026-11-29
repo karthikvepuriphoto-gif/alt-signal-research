@@ -1,0 +1,48 @@
+{
+ "MSTR_30d_avg_weight": 0.2615691872917189,
+ "MSTR_30d_weight_range": [
+  0.07611335212823381,
+  0.89814858318691
+ ],
+ "MSTR_ewma_avg_weight": 0.24972065159918777,
+ "MSTR_ewma_weight_range": [
+  0.07330904226619757,
+  0.8083870287689456
+ ],
+ "BTC_30d_avg_weight_IS": 0.3949609454855933,
+ "BTC_30d_avg_weight_OOS": 0.41584875297112056,
+ "BTC_30d_avg_weight_Full": 0.4085982055591952,
+ "BTC_ewma_avg_weight_IS": 0.3633495710423102,
+ "BTC_ewma_avg_weight_OOS": 0.39316009423053977,
+ "BTC_ewma_avg_weight_Full": 0.3828123058424899,
+ "T1_placebo": {
+  "real_oos_sharpe": 0.7253638368187767,
+  "p95": 0.9412729172576202,
+  "mean": 0.6761605636206256,
+  "pctile": 0.619,
+  "real_oos_maxdd": -0.07145200321261325,
+  "placebo_maxdd_median": -0.14785951962864796,
+  "share_placebos_with_smaller_dd": 0.0
+ },
+ "MSTR_placebo": {
+  "real_oos_sharpe": 0.7855209420888789,
+  "p95": 0.8889869118135535,
+  "mean": 0.698234676497718,
+  "pctile": 0.734
+ },
+ "BTC_placebo": {
+  "real_oos_sharpe": 0.8104429110900163,
+  "p95": 0.9584256436949864,
+  "mean": 0.7695890206034951,
+  "pctile": 0.58
+ },
+ "T1_fraction_months_invested": {
+  "SPY": 0.7949790794979079,
+  "EFA": 0.6861924686192469,
+  "IEF": 0.6652719665271967,
+  "GLD": 0.6736401673640168,
+  "DBC": 0.5564853556485355
+ },
+ "T1_start": "2007-01-03",
+ "last_close": "2026-11-28"
+}
