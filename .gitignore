@@ -12,3 +12,5 @@ data/trump_*.zip
 *.log
 __pycache__/
 claude_review/data/*.pkl
+claude_review/data/sec_frames/
+claude_review/data/*.parquet

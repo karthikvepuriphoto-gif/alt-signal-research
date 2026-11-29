@@ -1,0 +1,12 @@
+{
+ "breakeven_unpriced_low_return": -0.025000000000000022,
+ "edge_if_unpriced_low_minus100": -0.17508369019538642,
+ "edge_if_unpriced_low_minus50": -0.08535498872134564,
+ "edge_if_unpriced_low_equal_band": 0.026042202850827995,
+ "placebo_pctile": 0.98,
+ "placebo_p05": -2.927016174069355,
+ "placebo_p95": 2.5297352641703212,
+ "p_OOS": 0.31926034286945604,
+ "q_BH_pooled": 0.7559098264366025,
+ "pooled_n": 468
+}
