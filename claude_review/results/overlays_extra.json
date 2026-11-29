@@ -1,0 +1,26 @@
+{
+ "H5_descriptive": {
+  "IS": {
+   "overnight_gross_mean_bp": 3.317019128479608,
+   "intraday_mean_bp": 1.7354946432496767,
+   "overnight_t": 3.4469462720641704,
+   "intraday_t": 1.1699764903935794
+  },
+  "OOS": {
+   "overnight_gross_mean_bp": 4.248436523517971,
+   "intraday_mean_bp": 2.433416630352862,
+   "overnight_t": 2.4058907749523284,
+   "intraday_t": 1.4261951448948444
+  }
+ },
+ "P2_shifted_signal": {
+  "H3_real": -0.036235941312777076,
+  "H3_placebo_pctile": 0.8,
+  "H3_placebo_p95": 0.26045371815799,
+  "H3_placebo_mean": -0.27581544948795805,
+  "H4_real": -0.004839200668667942,
+  "H4_placebo_pctile": 0.616,
+  "H4_placebo_p95": 0.11079661270922359,
+  "H4_placebo_mean": -0.03437901882025389
+ }
+}
